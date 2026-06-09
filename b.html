@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabric Store Gallery</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="exp.css?v=2">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"   />
+
+  <style>
+    /* style.css */
+    .btn {
+      padding: 11px 32px;
+      background: #33363b;
+      border-radius: 3px;
+      font-size: 18px;
+    }
+
+    .card {
+      border: none;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-title {
+      font-weight: bold;
+    }
+
+    .footer {
+      background-color: #333;
+      color: #fff;
+    }
+
+    .card-text {
+      text-align: justify;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top bg-white shadow-lg ">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="images/logo1.png" height="10%" width="10%">
+        <span style="font-family:Haettenschweiler, 'Arial Narrow', sans-serif; font-size: 22px;">DEMPTOP</span>
+      </a>
+      <button class="navbar-toggler me-2" id="tog" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end " style="width: 250px;" tabindex="-1" id="offcanvasNavbar"
+        aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">DEPTOMP</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-center flex-grow-1 " style="padding-right: 250px;">
+            <li class="nav-item pe-3">
+              <a class="nav-link fw-bold  " style="font-size: 22px;" aria-current="page" href="exp.html">HOME</a>
+            </li>
+            <li class="nav-item pe-3">
+              <a class="nav-link fw-bold active  " style="font-size: 22px;" href="b.html">GALLERY</a>
+            </li>
+            <li class="nav-item pe-3"></li>
+            <a class="nav-link  fw-bold  " style="font-size: 22px;" href="ab.html">ABOUT</a>
+            </li>
+
+          </ul>
+          <button class="btn bg-dark text-white fw-bold buynow"><a style="text-decoration: none;color: #efefef;"
+              href="Untitled-1.html">SIGN IN</a></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5 p-5">
+    <div class="row">
+      <div class="col-md-12 text-center">
+        <h1 class="mb-0">Fabric Store Gallery</h1>
+      </div>
+    </div>
+  </div>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="images/detail-color-fabric-texture-samples.jpg" class="card-img-top" alt="Fabric 1">
+            <div class="card-body">
+              <h5 class="card-title">Cotton</h5>
+              <p class="card-text"> Cotton fabric is one of the most widely used textiles in the world, known for its
+                softness, breathability, and versatility.</p>
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal">View Details</a>
+              
+              <div class="modal fade rounded-0" id="productModal" tabindex="-1" aria-labelledby="productModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                  <div class="modal-content border-0" style="border-radius: 0px;">
+                    <div class="modal-header border-0 ">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body " style="display: flex;flex-direction: row;">
+                      <div class="container-fluid">
+                        <div class="row poprow">
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol ">
+                            <img src="images/detail-color-fabric-texture-samples.jpg" alt="Fabric Image"
+                              class="img-fluid " style="height: auto;">
+
+                          </div>
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol2">
+                            <div>
+                              <h3>DESIGNER TEXTILE</h3>
+                              <h3>$135</h3>
+                              <ul>
+                                <li>Natural Materials</li>
+                                <li>Interior Design</li>
+                                <li>Guaranteed Quality</li>
+                                <li>Unique Design</li>
+                              </ul>
+                              <p>Fabric layout is essentially the process of creating layouts for woven, knitted, or
+                                published fabrics or textile surface area garment textiles. What do you think of our
+                                Fabric Store Template?</p>
+                            </div>
+                            <button type="button" class="btn btn-success"><a href="Untitled-1.html"
+                                style="text-decoration: none;color: #efefef;">Buy now</a></button>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="images/denim.jpg" class="card-img-top" alt="Fabric 2">
+            <div class="card-body">
+              <h5 class="card-title">Denim</h5>
+              <p class="card-text"> Cotton fabric is one of the most widely used textiles in the world, known for its
+                softness, breathability, and versatility.</p>
+              <div class="modal fade rounded-0" id="productModal2" tabindex="-1" aria-labelledby="productModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                  <div class="modal-content border-0" style="border-radius: 0px;">
+                    <div class="modal-header border-0 ">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body " style="display: flex;flex-direction: row;">
+                      <div class="container-fluid">
+                        <div class="row poprow" style="overflow: hidden;">
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol ">
+                            <img src="images/denim.jpg" alt="Fabric Image" class="img-fluid "
+                              style="height: auto;">
+
+                          </div>
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol2">
+                            <div>
+                              <h3>DENIM</h3>
+                              <h3>$89</h3>
+                              <ul>
+                                <li>Natural Materials</li>
+                                <li>Interior Design</li>
+                                <li>Guaranteed Quality</li>
+                                <li>Unique Design</li>
+                              </ul>
+                              <p>Fabric layout is essentially the process of creating layouts for woven, knitted, or
+                                published fabrics or textile surface area garment textiles. What do you think of our
+                                Fabric Store Template?</p>
+                            </div>
+                            <button type="button" class="btn btn-success"><a href="Untitled-1.html"
+                                style="text-decoration: none;color: #efefef;">Buy now</a></button>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal2">View
+                Details</a>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="images/clothes-clothing-store.jpg" class="card-img-top" alt="Fabric 3">
+            <div class="card-body">
+              <h5 class="card-title">Wool</h5>
+              <p class="card-text"> Cotton fabric is one of the most widely used textiles in the world, known for its
+                softness, breathability, and versatility.</p>
+              <div class="modal fade rounded-0" id="productModal3" tabindex="-1" aria-labelledby="productModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                  <div class="modal-content border-0" style="border-radius: 0px;">
+                    <div class="modal-header border-0 ">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body " style="display: flex;flex-direction: row;">
+                      <div class="container-fluid">
+                        <div class="row poprow">
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol ">
+                            <img src="images/clothes-clothing-store.jpg" alt="Fabric Image" class="img-fluid "
+                              style="height: auto;">
+
+                          </div>
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol2">
+                            <div>
+                              <h3>BEDSIDE TEXTILE</h3>
+                              <h3>$89</h3>
+                              <ul>
+                                <li>Natural Materials</li>
+                                <li>Interior Design</li>
+                                <li>Guaranteed Quality</li>
+                                <li>Unique Design</li>
+                              </ul>
+                              <p>Fabric layout is essentially the process of creating layouts for woven, knitted, or
+                                published fabrics or textile surface area garment textiles. What do you think of our
+                                Fabric Store Template?</p>
+                            </div>
+                            <button type="button" class="btn btn-success"><a href="Untitled-1.html"
+                                style="text-decoration: none;color: #efefef;">Buy now</a></button>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal3">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="images/gold.jpg" class="card-img-top" alt="Fabric 4">
+            <div class="card-body">
+              <h5 class="card-title">satin</h5>
+              <p class="card-text">S Cotton fabric is one of the most widely used textiles in the world, known for its
+                softness, breathability, and versatility.</p>
+              <div class="modal fade rounded-0" id="productModal4" tabindex="-1" aria-labelledby="productModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                  <div class="modal-content border-0" style="border-radius: 0px;">
+                    <div class="modal-header border-0 ">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body " style="display: flex;flex-direction: row;">
+                      <div class="container-fluid">
+                        <div class="row poprow">
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol ">
+                            <img src="images/gold.jpg" alt="Fabric Image" class="img-fluid "
+                              style="height: auto;">
+
+                          </div>
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol2">
+                            <div>
+                              <h3>BEDSIDE TEXTILE</h3>
+                              <h3>$89</h3>
+                              <ul>
+                                <li>Natural Materials</li>
+                                <li>Interior Design</li>
+                                <li>Guaranteed Quality</li>
+                                <li>Unique Design</li>
+                              </ul>
+                              <p>Fabric layout is essentially the process of creating layouts for woven, knitted, or
+                                published fabrics or textile surface area garment textiles. What do you think of our
+                                Fabric Store Template?</p>
+                            </div>
+                            <button type="button" class="btn btn-success"><a href="Untitled-1.html"
+                                style="text-decoration: none;color: #efefef;">Buy now</a></button>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal4">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="images/mbr-4-872x581.jpg" class="card-img-top" alt="Fabric 5">
+            <div class="card-body">
+              <h5 class="card-title">Polyster</h5>
+              <p class="card-text"> Cotton fabric is one of the most widely used textiles in the world, known for its
+                softness, breathability, and versatility.</p>
+              <div class="modal fade rounded-0" id="productModal5" tabindex="-1" aria-labelledby="productModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                  <div class="modal-content border-0" style="border-radius: 0px;">
+                    <div class="modal-header border-0 ">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body " style="display: flex;flex-direction: row;">
+                      <div class="container-fluid">
+                        <div class="row poprow">
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol ">
+                            <img src="images/mbr-4-872x581.jpg" alt="Fabric Image" class="img-fluid "
+                              style="height: auto;">
+
+                          </div>
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol2">
+                            <div>
+                              <h3>BEDSIDE TEXTILE</h3>
+                              <h3>$89</h3>
+                              <ul>
+                                <li>Natural Materials</li>
+                                <li>Interior Design</li>
+                                <li>Guaranteed Quality</li>
+                                <li>Unique Design</li>
+                              </ul>
+                              <p>Fabric layout is essentially the process of creating layouts for woven, knitted, or
+                                published fabrics or textile surface area garment textiles. What do you think of our
+                                Fabric Store Template?</p>
+                            </div>
+                            <button type="button" class="btn btn-success"><a href="Untitled-1.html"
+                                style="text-decoration: none;color: #efefef;">Buy now</a></button>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal5">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="images/mbr-618x412 (1).jpg" class="card-img-top" alt="Fabric 6">
+            <div class="card-body">
+              <h5 class="card-title">Treads</h5>
+              <p class="card-text">S Cotton fabric is one of the most widely used textiles in the world, known for its
+                softness, breathability, and versatility.</p>
+              <div class="modal fade rounded-0" id="productModal6" tabindex="-1" aria-labelledby="productModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-lg">
+                  <div class="modal-content border-0" style="border-radius: 0px;">
+                    <div class="modal-header border-0 ">
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body " style="display: flex;flex-direction: row;">
+                      <div class="container-fluid">
+                        <div class="row poprow">
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol ">
+                            <img src="images/mbr-618x412 (1).jpg" alt="Fabric Image" class="img-fluid "
+                              style="height: auto;">
+
+                          </div>
+                          <div class="col-lg-6 col-md-12 col-sm-12 popcol2">
+                            <div>
+                              <h3>BEDSIDE TEXTILE</h3>
+                              <h3>$89</h3>
+                              <ul>
+                                <li>Natural Materials</li>
+                                <li>Interior Design</li>
+                                <li>Guaranteed Quality</li>
+                                <li>Unique Design</li>
+                              </ul>
+                              <p>Fabric layout is essentially the process of creating layouts for woven, knitted, or
+                                published fabrics or textile surface area garment textiles. What do you think of our
+                                Fabric Store Template?</p>
+                            </div>
+                            <button type="button" class="btn btn-success"><a href="Untitled-1.html"
+                                style="text-decoration: none;color: #efefef;">Buy now</a></button>
+
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#productModal6">View
+                Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer py-4">
+    <div class="container text-center">
+      <p class="m-0">Copyright &copy; 2023 Fabric Store</p>
+    </div>
+  </footer>
+
+
+</body>
+
+</html>
+

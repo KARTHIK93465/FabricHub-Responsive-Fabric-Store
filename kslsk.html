@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabric-store/sign-in</title>
+  <link rel="stylesheet" href="exp.css?v=2">
+  <style>
+    @keyframes slideIn {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(0); }
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-5px); }
+      50% { transform: translateX(5px); }
+      75% { transform: translateX(-5px); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+      }
+      40% {
+        transform: translateY(-10px);
+      }
+      60% {
+        transform: translateY(-5px);
+      }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0); }
+      to { transform: scale(1); }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes glow {
+      0% { box-shadow: 0 0 5px #2aa3ae; }
+      50% { box-shadow: 0 0 20px #2aa3ae; }
+      100% { box-shadow: 0 0 5px #2aa3ae; }
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      background-image: url("images/coverpic.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+      overflow-y: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+      width: 400px;
+      animation: slideIn 1s ease-in-out, fadeIn 1s ease-in-out, zoomIn 1s ease-in-out;
+    }
+
+    #thik {
+      display: none;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="email"] {
+      width: 100%;
+      padding: 15px;
+      margin: 5px 0 20px 0;
+      display: inline-block;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+      animation: bounce 0.5s;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    input[type="email"]:focus {
+      animation: shake 0.5s;
+    }
+
+    input[type="text"]:hover,
+    input[type="password"]:hover,
+    input[type="email"]:hover {
+      animation: pulse 0.5s;
+    }
+
+    input[type="submit"] {
+      background-color: #2aa3ae;
+      color: white;
+      padding: 15px 20px;
+      margin: 8px 0;
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      opacity: 0.9;
+      transition: background-color 0.3s ease;
+      animation: pulse 1.5s infinite;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #1e8b98;
+      opacity: 1;
+    }
+
+    .signup-form {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .signup-form a {
+      color: #4CAF50;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Sign Up</h2>
+    <form id="form">
+      <input type="text" id="username" placeholder="Username" required><br>
+      <input type="password" id="password" placeholder="Password" required><br>
+      <input type="email" id="email" placeholder="Email" required><br>
+      <input type="submit" value="Submit" onclick="karthik()" id="kar">
+    </form>
+    <a href="exp.html"><input type="submit" value="Redireect" onclick="sai()" id="thik"></a>
+    <div class="signup-form">
+      <p>Already have an account? <a href="Untitled-1.html">sign In</a></p>
+    </div>
+  </div>
+
+  <script src="exp.js?v=2"></script>
+</body>
+</html>
+
